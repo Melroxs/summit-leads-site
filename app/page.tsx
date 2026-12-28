@@ -61,6 +61,7 @@ export default function Home() {
           <a href="#services" onClick={() => setMenuOpen(false)}>What we do</a>
           <a href="#approach" onClick={() => setMenuOpen(false)}>Our approach</a>
           <a href="#work" onClick={() => setMenuOpen(false)}>Who we help</a>
+          <a href="/roofing-growth">Roofing growth</a>
           <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
           <a className="nav-cta" href="#contact" onClick={() => setMenuOpen(false)}>Let’s talk <span>↗</span></a>
         </nav>
@@ -149,7 +150,7 @@ export default function Home() {
           <label>Your name<input name="name" required placeholder="How should we address you?" /></label>
           <label>Work email<input name="email" type="email" required placeholder="you@company.com" /></label>
           <label>Business / company<input name="business" placeholder="Your business name" /></label>
-          <label>What can we help with?<select name="service" defaultValue=""><option value="" disabled>Select a service</option><option>Lead generation & marketing</option><option>Website development</option><option>App & custom software development</option><option>AI & business automation</option><option>Something else</option></select></label>
+          <label>What can we help with?<select name="service" defaultValue=""><option value="" disabled>Select a service</option><option>Lead generation & marketing</option><option>Website development</option><option>App & custom software development</option><option>AI & business automation</option><option>Roofing lead generation & appointment setting</option><option>Roofing AI receptionist & automation</option><option>Roofing Growth combined package</option><option>Something else</option></select></label>
           <label className="full-field">A little about your project<textarea name="message" rows={4} placeholder="What are you looking to achieve?" /></label>
           <div className="form-bottom"><button className="button button-primary" type="submit">Send your enquiry <span>↗</span></button><small>{sent ? "Your email app should open with your enquiry." : "Your details will be used only to respond to your enquiry."}</small></div>
         </form>
